@@ -1,12 +1,9 @@
-import SignIn from "@/components/SignIn";
-import { FC } from "react";
+import { AuthCard } from "@/features/auth";
 
-const page: FC = () => {
+export default function SignInPage() {
   return (
-      <div className="h-full max-w-2xl mx-auto flex flex-col items-center justify-center">
-        <SignIn />
-      </div>
+    <div className="h-full max-w-2xl mx-auto flex flex-col items-center justify-center">
+      <AuthCard mode="signin" />
+    </div>
   );
-};
-
-export default page;
+}
